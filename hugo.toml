@@ -1,0 +1,99 @@
+baseURL = "https://lihb-homepage.pages.dev/"
+locale = "zh-cn"
+title = "Li Haibin · 个人主页"
+theme = "PaperMod"
+
+hasCJKLanguage = true
+enableRobotsTXT = true
+enableEmoji = true
+enableInlineShortcodes = true
+
+[pagination]
+  pagerSize = 10
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "博客"
+    url = "posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "projects"
+    name = "项目"
+    url = "projects/"
+    weight = 20
+  [[menu.main]]
+    identifier = "resources"
+    name = "资源"
+    url = "resources/"
+    weight = 30
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "about/"
+    weight = 40
+  [[menu.main]]
+    identifier = "search"
+    name = "搜索"
+    url = "search/"
+    weight = 50
+
+[params]
+  env = "production"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = true
+  ShowRssButtonInSectionTermList = true
+  ShowFullTextInRSS = false
+  ShowToc = true
+  TocOpen = false
+  hidemeta = false
+  hideSummary = false
+  disableSpecial1stPost = true
+  disableScrollToTop = false
+  disableAnchoredHeadings = false
+
+  [params.assets]
+    favicon = "favicon.ico"
+    favicon16x16 = "favicon-16x16.png"
+    favicon32x32 = "favicon-32x32.png"
+    apple_touch_icon = "apple-touch-icon.png"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/lihb-0725"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+  [params.fuseOpts]
+    isCaseSensitive = false
+    shouldSort = true
+    minMatchCharLength = 1
+    keys = ["title", "summary", "content"]
+    threshold = 0.4
+    location = 0
+    distance = 100
+    ignoreLocation = false
+    useExtendedSearch = true
+    ignoreFieldNorm = false
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.highlight]
+    noClasses = false
+  [markup.tableOfContents]
+    startLevel = 1
+    endLevel = 4

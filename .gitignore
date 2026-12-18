@@ -1,0 +1,10 @@
+# Hugo build output
+public/
+resources/_gen/
+hugo_stats.json
+.hugo_build.lock
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
