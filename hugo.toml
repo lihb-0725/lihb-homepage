@@ -2,6 +2,7 @@ baseURL = "https://lihb0725.pages.dev/"
 locale = "zh-cn"
 title = "Li Haibin · 个人主页"
 theme = "PaperMod"
+defaultContentLanguage = "zh"
 
 hasCJKLanguage = true
 enableRobotsTXT = true
